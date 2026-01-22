@@ -1,0 +1,43 @@
+body {
+  box-sizing: border-box;
+}
+
+.font-display {
+  font-family: "Playfair Display", serif;
+}
+
+.font-body {
+  font-family: "Raleway", sans-serif;
+}
+
+/* Animations & effects */
+.product-card {
+  transition: all 0.4s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+}
+
+.brass-shimmer {
+  background-image: linear-gradient(90deg, #d4af37, #f4e04d, #d4af37);
+  background-size: 200% 100%;
+  animation: shimmer 3s linear infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+.geometric-pattern {
+  background-image: radial-gradient(
+    rgba(212, 175, 55, 0.06) 1px,
+    transparent 1px
+  );
+  background-size: 40px 40px;
+}
