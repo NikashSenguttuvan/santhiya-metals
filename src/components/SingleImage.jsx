@@ -1,26 +1,27 @@
 import { useParams, useNavigate } from "react-router-dom";
-import { productMedia } from "./productMedia";
+import { productMedia } from "../components/productMedia";
 
 export default function SingleImage() {
   const { productId, imageIndex } = useParams();
   const navigate = useNavigate();
 
-  const image = productMedia[productId]?.images?.[Number(imageIndex)];
+  const media = productMedia[productId];
+  const img = media?.images[imageIndex];
 
-  if (!image) {
-    return <p className="text-center py-20">Image not found</p>;
+  if (!img) {
+    return <div className="py-20 text-center text-white">Image not found</div>;
   }
 
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center bg-black">
-      <img src={image} alt="Product" className="max-h-[80vh] rounded-lg" />
+    <section className="min-h-screen bg-black flex flex-col items-center justify-center">
+      <img src={img} alt="Product" className="max-h-[80vh] rounded-xl" />
 
       <button
         onClick={() => navigate(-1)}
-        className="mt-6 px-6 py-2 bg-[#d4af37] text-black rounded"
+        className="mt-6 text-[#d4af37] underline"
       >
-        ← Back to Gallery
+        Back to gallery
       </button>
-    </div>
+    </section>
   );
 }

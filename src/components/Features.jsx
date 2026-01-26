@@ -8,7 +8,8 @@ export default function Features() {
 
         <p className="text-lg max-w-2xl text-[#5a5248] leading-relaxed">
           With over 25 years of experience, Santhiya Metals delivers premium
-          brass, copper, and kalasam with exceptional craftsmanship.
+          brass, copper, and kalasam with exceptional craftsmanship. Quality is
+          our signature. We only deliver the best.
         </p>
       </div>
     </section>
