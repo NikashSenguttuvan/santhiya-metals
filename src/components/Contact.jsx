@@ -43,9 +43,7 @@ export default function Contact() {
 
           <p className="text-lg mb-2">📞 8220459971 / 9443071405</p>
           <p className="text-lg mb-2">✉️ senthilkumarv742@gmail.com</p>
-          <p className="text-lg">
-            📍 3, Viswanathr Colony, Kumbakonam, Tamil Nadu 612001
-          </p>
+          <p className="text-lg">📍 Kumbakonam, Thanjavur, Tamil Nadu, India</p>
         </div>
 
         {/* FORM */}
